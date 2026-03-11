@@ -1,0 +1,123 @@
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1em;
+            color: #bdc3c7;
+        }
+
+        .table-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .movie-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .movie-table th {
+            background-color: #3498db;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1em;
+        }
+
+        .movie-table th:first-child {
+            text-align: center;
+            width: 80px;
+        }
+
+        .movie-table th:last-child {
+            text-align: right;
+        }
+
+        .movie-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Alternating Row Colors */
+        .movie-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .movie-table tr:hover {
+            background-color: #e8f4f8;
+        }
+
+        .rank {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .rank-1 {
+            color: #f1c40f;
+            font-size: 1.3em;
+        }
+
+        .rank-2 {
+            color: #95a5a6;
+            font-size: 1.2em;
+        }
+
+        .rank-3 {
+            color: #cd7f32;
+            font-size: 1.2em;
+        }
+
+        /* Movie Title */
+        .movie-title {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .year {
+            color: #7f8c8d;
+        }
+
+        .earnings {
+            text-align: right;
+            font-weight: bold;
+            color: #27ae60;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 1.5em;
+            }
+
+            .movie-table th,
+            .movie-table td {
+                padding: 10px 8px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
